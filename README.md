@@ -189,6 +189,32 @@ My personal portfolio — AI & ML projects, skills and journey, built as a clean
 <tr>
 <td width="50%" valign="top">
 
+#### [🧪 SiteScore — Agentic AI Website Tester](https://github.com/Siddartha-Jamandla/CareerPlus-SiteScore)
+
+Agentic AI that tests any website — Planner → Executor → Verifier, 27 checks (SEO, security, accessibility, performance, links, images, forms), Score 0–100 + Grade A–F with a fix for every failure, bulk testing and printable reports. Full-stack with Python + SQLite, accounts and admin panel.
+
+🌐 Live: [careerplussitescore.pythonanywhere.com](https://careerplussitescore.pythonanywhere.com/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stars](https://img.shields.io/github/stars/Siddartha-Jamandla/CareerPlus-SiteScore?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+#### [💼 JobPilot — Agentic AI Job Automation](https://github.com/Siddartha-Jamandla/CareerPlus-JobPilot)
+
+Agentic AI for job hunting — live jobs from 4 sources, Smart Score matching to your real skills, cover letters in 3 styles, resume tips, interview prep, and a Saved → Applied → Interview → Offer pipeline. Full-stack with Python + SQLite, accounts and admin panel.
+
+🌐 Live: [careerplusjobpilot.pythonanywhere.com](https://careerplusjobpilot.pythonanywhere.com/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stars](https://img.shields.io/github/stars/Siddartha-Jamandla/CareerPlus-JobPilot?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### [🪔 Blow Crackers](https://github.com/Siddartha-Jamandla/Blow-Crackers)
 
 Blow 100 Diwali crackers yourself in the browser — interactive fireworks with realistic sounds, 5 themes, Sky Writing, smooth on 2GB phones.
@@ -224,24 +250,6 @@ Clean LearnHub rebuild — C + DSA flagships, no C++ course. Brand: LearnHub, on
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 Testing Agent
-Agentic AI that tests websites — Planner → Executor → Verifier, with real link, image, form and security-header checks. Python + SQLite. Demo run: 67.7% pass rate.
-<br><br>
-`Status: Built — repo coming soon`
-
-</td>
-<td width="50%" valign="top">
-
-#### 💼 Job Automation Agent
-Agentic AI for job hunting — live job fetching, skill-match scoring on my resume, cover-letter generator, and a Saved → Applied → Interview → Offer pipeline with analytics. Python + SQLite.
-<br><br>
-`Status: Built — repo coming soon`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### 📶 OffGrid Chat
 Offline-only Android chat, phone-to-phone with no internet or SIM — Bluetooth + Wi-Fi Direct, AES-256 encryption, offline queue and mesh relay. Kotlin + Jetpack Compose.
 <br><br>
@@ -274,8 +282,8 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 #### 🏆 Highlights
 
-- 🌐 **4 live sites** — ShopEase, LearnHub, MY-Portfolio, Blow Crackers
-- 🤖 **4 AI projects built** — CareerPlus+, Testing Agent, Job Automation Agent, Jarvis
+- 🌐 **6 live sites** — ShopEase, LearnHub, MY-Portfolio, Blow Crackers, SiteScore, JobPilot
+- 🤖 **4 AI projects built** — CareerPlus+, SiteScore, JobPilot, Jarvis
 - 📚 **8 public repos** — 3 stars, on GitHub since Oct 2025
 - 🎓 **Diploma in Computer Engineering — 80%**, B.Tech AI & ML in progress
 - 🚀 **ShopEase & LearnHub** being upgraded daily to full-stack Python + SQLite
@@ -359,6 +367,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 ### 🤝 Open to
 
+- 🏆 **OpenAI × Equal AI BUILDERS** — applicant, Hyderabad, 21–22 Nov 2026, 48-hour AI hackathon
 - 💼 **Paid remote internships** — AI / ML, Python, Web Development
 - 🤖 AI / Machine Learning projects
 - 🌐 Full-stack web development
