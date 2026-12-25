@@ -1,7 +1,7 @@
 <!-- ========================================================= -->
 <!--  GitHub Profile README — Siddartha Jamandla               -->
 <!--  WHOLE version, 10 Nov 2026 — the full profile, exactly   -->
-<!--  like the Arif Hasan reel (instagram.com/reel/DbSQZG0vsqn, -->
+<!--  like the Arif Hasan reel (reference reel, -->
 <!--  @arifhaxn / arifhaxn) — layout only; Arif's name, photo,  -->
 <!--  projects and stats were NOT copied. Everything here is    -->
 <!--  Siddartha's own verified data, and NOTHING was cut: the    -->
@@ -48,7 +48,7 @@
 
 ```text
 $ whoami
-→ siddartha-jamandla — AI & ML student who learns by building
+→ siddartha-jamandla — AI & ML student & Founder of CareerPlus+ who learns by building
 
 $ cat focus.txt
 → AI & ML · AI Agents & Automation · Responsive web apps · DSA & OOP
@@ -163,7 +163,7 @@ Modern e-commerce experience — curated products, smart filtering, easy navigat
 <tr>
 <td width="50%" valign="top">
 
-#### [📚 LearnHub — LMS Website](https://github.com/Siddartha-Jamandla/LearnHub-LMS-Website)
+#### [📚 LearnHub — LMS Website (legacy version)](https://github.com/Siddartha-Jamandla/LearnHub-LMS-Website)
 
 Online learning platform with expert-led courses in web development, programming, design, marketing, AI, and business — wishlist and cart, secure checkout and personalised, career-focused learning. Now full-stack with Python + SQLite.
 
@@ -284,7 +284,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 - 🌐 **6 live sites** — ShopEase, LearnHub, MY-Portfolio, Blow Crackers, SiteScore, JobPilot
 - 🤖 **4 AI projects built** — CareerPlus+, SiteScore, JobPilot, Jarvis
-- 📚 **8 public repos** — 3 stars, on GitHub since Oct 2025
+- 📚 **11 public repos** — on GitHub since Oct 2025
 - 🎓 **Diploma in Computer Engineering — 80%**, B.Tech AI & ML in progress
 - 🚀 **ShopEase & LearnHub** being upgraded daily to full-stack Python + SQLite
 
@@ -294,13 +294,12 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Siddartha-Jamandla/Siddartha-Jamandla/output/github-contribution-grid-snake-dark.svg" />
+<picture>  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Siddartha-Jamandla/Siddartha-Jamandla/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Siddartha-Jamandla/Siddartha-Jamandla/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/Siddartha-Jamandla/Siddartha-Jamandla/output/github-contribution-grid-snake.svg" alt="Contribution snake — generated daily by GitHub Actions" />
 </picture>
 
-**181 contributions in the last year · 14 active days · busiest day: 69 contributions on 9 Nov 2026** *(snapshot, 10 Nov 2026)*
+
 
 *Generated daily by GitHub Actions.*
 
@@ -312,7 +311,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 <div align="center">
 
-**Quickdraw** ✅ · **YOLO** ✅ · **Pull Shark** ⏳ (16 merged PRs done — the badge appears once GitHub processes it)
+**Quickdraw** ✅ · **YOLO** ✅ · **Pull Shark x2** ✅
 
 </div>
 
@@ -362,12 +361,13 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 - **Diploma in Computer Engineering — 80%**, Warangal Institute of Technology and Science
 - **SSC — 78%**, ZPHS Itikalapally, Narsampet
 - **Certification:** Web Designing and Development, CADD Centre, Hanumakonda
+- **Certification:** Oracle Agentic AI Certified Foundations Associate (Dec 2026) 
 
 ---
 
 ### 🤝 Open to
 
-- 🏆 **OpenAI × Equal AI BUILDERS** — applicant, Hyderabad, 21–22 Nov 2026, 48-hour AI hackathon
+
 - 💼 **Paid remote internships** — AI / ML, Python, Web Development
 - 🤖 AI / Machine Learning projects
 - 🌐 Full-stack web development
@@ -380,7 +380,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 - 📧 **Email:** siddarthajamandla@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/siddartha-jamandla-97350b384](https://www.linkedin.com/in/siddartha-jamandla-97350b384)
-- 📸 **Instagram:** [instagram.com/siddu_edits_hub](https://www.instagram.com/siddu_edits_hub)
+
 - 🌐 **Portfolio:** [siddartha-jamandla.github.io/MY-Portfolio](https://siddartha-jamandla.github.io/MY-Portfolio/)
 - 🐙 **GitHub:** [github.com/Siddartha-Jamandla](https://github.com/Siddartha-Jamandla)
 
@@ -400,9 +400,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
   <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A101F" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.instagram.com/siddu_edits_hub/">
-  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
-</a>
+
 &nbsp;&nbsp;
 <a href="https://siddartha-jamandla.github.io/MY-Portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0A101F" alt="Portfolio" />
