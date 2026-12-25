@@ -284,7 +284,7 @@ Voice assistant with wake-word mode, YouTube voice control, weather / news / Wik
 
 - 🌐 **6 live sites** — ShopEase, LearnHub, MY-Portfolio, Blow Crackers, SiteScore, JobPilot
 - 🤖 **4 AI projects built** — CareerPlus+, SiteScore, JobPilot, Jarvis
-- 📚 **11 public repos** — on GitHub since Oct 2025
+- 📚 **12 public repos** — on GitHub since Oct 2025
 - 🎓 **Diploma in Computer Engineering — 80%**, B.Tech AI & ML in progress
 - 🚀 **ShopEase & LearnHub** being upgraded daily to full-stack Python + SQLite
 
